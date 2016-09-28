@@ -17,6 +17,7 @@ desenvolvimentismo de software. Isso inclui a documentação dos requisitos func
    Desenvolver um software que apoie pequenas e médias empresas a documentar seus sistemas, de maneira que seja flexível ao ponto de empresas com ou sem uma estrutura de processos possam usufruir do software.
 
 #Descrição dos Atores 
+
 1. Engenheiro de Requisitos: 
    Pessoa na empresa responsável por levantar os requisitos funcionais e não-funcionais, geralmente esse ator pode       se o dono da empresa e ate mesmo o desenvolvedor mais velho(na organização) ou que mais conhece o negócio. Porém independentemente de quem o ocupe o cargo, as necessidades são as mesmas, seguem listadas abaixo.:
   
@@ -46,9 +47,14 @@ desenvolvimentismo de software. Isso inclui a documentação dos requisitos func
 
 </table>
 `
+|---------------------------------------------------------------------------------------------|
+
 2. Líder Técnico
    Dados as mais diversas composições de equipes de desenvolvimento de software, principalmente em empresas que não uma estrutura de processos bem definida. Tem o papel do líder técnico, pessoa que mais entende das tecnologias envolvidas para a construção do produto.
    As principais preocupações desse profissional e entregar um software funcionando conforme o esperado e que atenda as expectativas do cliente. Principal cliente dos documentos produzidos, pelo Eng. de Requisitos, também principal interessado na rastreabilidade desses documentos com o que foi produzido por ele e sua equipe se for o caso. 
    Outro ponto importante e que geralmente esse profissional e quem cria a arquitetura do software em questão, sendo seria de grande aproveito se o sistema pudesse fornecer meios do Líder técnico documentar suas idéias.
+
+|---------------------------------------------------------------------------------------------|
+
 3. Analista de Testes: 
    Documentar casos de teste, cliente dos documentos produzidos pelo Engenheiro de Requisitos, visa documentar seus casos de teste e manter uma rastreabilidade do mesmo com os requisitos e com o os componentes de software respectivos.
