@@ -80,6 +80,7 @@ desenvolvimentismo de software. Isso inclui a documentação dos requisitos func
 		Engenheiro de Requisitos, visa documentar seus casos de teste e 
 		manter uma rastreabilidade do mesmo com os requisitos e com o os 
 		componentes de software respectivos.
+                (Nota.: Sabemos que a maioria das organizações não seguem técnicas bem estabelecidas de testes. Porém com o surgimento da Integração Contínua acreditamos que prover esse apoio serve com incentivo a adoção de teste na organização. )
 	</td>
   </tr>
 </table>
