@@ -13,12 +13,12 @@ Apoiar com padrões de documentação o ciclo de vida de um software desenvolvid
 #Posicionamento
   **1. Oportunidade de negocio**
 
-    Este software e uma iniciativa coletiva a ser usada como instrumento de avaliação na matéria de Métodos e Ferramentas para **MÉTODOS E FERRAMENTAS DE ENGENHARIA DE SOFTWARE/Prof.Me. Otávio Calaça Xavier/2016-2/INF-UFG**, porém visamos também chegar a um software estável a ponto de ser usado em produção pelas empresas de software que tenham interesse em melhorar suas práticas de documentação.
+Este software e uma iniciativa coletiva a ser usada como instrumento de avaliação na matéria de Métodos e Ferramentas para **MÉTODOS E FERRAMENTAS DE ENGENHARIA DE SOFTWARE/Prof.Me. Otávio Calaça Xavier/2016-2/INF-UFG**, porém visamos também chegar a um software estável a ponto de ser usado em produção pelas empresas de software que tenham interesse em melhorar suas práticas de documentação.
      Acreditamos que o mesmo possa vim a receber contribuições, e também visamos que o mesmo possa ser acessível pelas mais diversas empresas, por isso este software e licenciado sob a GPLv3, que da livres direitos de uso do software.
 
  **2. Relato do problema**
 
-   Desenvolver um software que apoie pequenas e médias empresas a documentar seus sistemas, de maneira que seja flexível ao ponto de empresas com ou sem uma estrutura de processos possam usufruir do software.
+Desenvolver um software que apoie pequenas e médias empresas a documentar seus sistemas, de maneira que seja flexível ao ponto de empresas com ou sem uma estrutura de processos possam usufruir do software.
 
 #Descrição dos Atores 
 `
