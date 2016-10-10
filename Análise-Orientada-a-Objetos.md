@@ -16,6 +16,6 @@
 
 ###Note que não possível que qualquer projeto de software atenda com 100% de eficiência todos os requisitos não-funcionais acima listados, cabe ao arquiteto de software ter o discernimento de quais pontos são de maior valor para o negócio , e elaborar uma arquitetura que atenda o mesmos.
 
-
+https://lh6.googleusercontent.com/nezR0U8leC_rvNF5Xk6EMt8AIlVpaPr7gBSPoKclDVhRI0-gcc3xxwV09w8rP-vIfLX78zCMqE1qdnY=w1375-h786-rw
 ![]
 (https://lh6.googleusercontent.com/nezR0U8leC_rvNF5Xk6EMt8AIlVpaPr7gBSPoKclDVhRI0-gcc3xxwV09w8rP-vIfLX78zCMqE1qdnY=w1375-h786-rw)
