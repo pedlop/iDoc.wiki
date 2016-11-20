@@ -1,0 +1,1 @@
+# Tabela de Rastreabilidade -  Histórias de Usuário X Casos de Uso
