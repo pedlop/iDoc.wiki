@@ -1,0 +1,1 @@
+# Documento com todos os casos de uso do projeto, onde cada Caso de Uso e proveniente de uma história de usuário.
