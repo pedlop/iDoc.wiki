@@ -1,7 +1,7 @@
 # Casos de Uso
-----
+
 #####Documento com todos os casos de uso do projeto, onde cada é proveniente de uma história de usuário.
-#####O Número do Caso de Uso Informado abaixo se dá pelo número da História de Usuário. Por exemplo, a HU1 se relaciona com o CSU1.
+#####O Número do Caso de Uso Informado abaixo se dá pelo número da História de Usuário. Por exemplo, a HU01 se relaciona com o CSU01.
 _Nome Caso Uso_| _Descrição única do caso de uso_
 --------------|-------------------------------
 **Código Único:**|**CSU - 07**
@@ -13,5 +13,17 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Fluxos Alternativos:**|**A1) Quando um Novo Documento é criado e ele é o primeiro documento do Projeto, a ferramenta não irá realizar nenhum procedimento, devido ao fato de que não há outro documento para se relacionar.</br>A2) Quando um Novo Documento é criado e este não tem nenhum vínculo com o(s) documento(s) criado(s) anteriormente.**
 **Fluxos de Exceção:**|**A ferramenta pode não estar totalmente configurada para identificar os documentos com inter-ligação.**
 **Pós-condições:**|**Uma tabela é montada indicando a correlação entre os documentos de acordo com o Projeto montado. Por exemplo, a relação entre o documento de Requisitos e o Documento de Casos de Uso.**
+**Histórico: **|**Pedro Victor , Novembro de 2016.**
+**Notas de Implementação:**|
+|
+**Código Único:**|**CSU - 08**
+**Sumário**|**A Ferramenta se apoia em um sistema em que são atríbuidas tarefas para os funcionários nos Documentos criados ou a criar.**
+**Ator Primário:**|**Tarefas atríbuidas no sistema pelo Chefe.**
+**Ator Secundário:**|**Responsáveis por realizar cada tarefa.**
+**Pré-Condições:**|**A completar.**
+**Fluxo Principal:**|**A completar.**
+**Fluxos Alternativos:**|**A completar.**
+**Fluxos de Exceção:**|**A completar.**
+**Pós-condições:**|**A completar.**
 **Histórico: **|**Pedro Victor , Novembro de 2016.**
 **Notas de Implementação:**|
