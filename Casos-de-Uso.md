@@ -1,1 +1,17 @@
-# Documento com todos os casos de uso do projeto, onde cada Caso de Uso e proveniente de uma história de usuário.
+# Casos de Uso
+----
+#####Documento com todos os casos de uso do projeto, onde cada é proveniente de uma história de usuário.
+#####O Número do Caso de Uso Informado abaixo se dá pelo número da História de Usuário. Por exemplo, a HU1 se relaciona com o CSU1.
+_Nome Caso Uso_| _Descrição única do caso de uso_
+--------------|-------------------------------
+**Código Único:**|**CSU - 07**
+**Sumário**|**O Sistema analisará o vinculo entre documentos criados para determinado Projetoe, criará uma tabela de rastreabilidade.**
+**Ator Primário:**|**Novo Documento criado.**
+**Ator Secundário:**|**Documentos já existentes naquele Projeto.**
+**Pré-Condições:**|**Documentos já foram previamente criados no mesmo Projeto, estes documentos se correlacionam. Certas determinações e especificações dependem ou são utilizadas no Novo Documento criado.**
+**Fluxo Principal:**|**O Fluxo seguirá basicamente com os passos em que o usuário do Sistema irá criar um Novo Documento para seu Projeto e a própria ferramenta, visando funcionalidades ligadas com as dependências entre documentos existentes e sugeridas para o MPS.BR, por exemplo, cria uma tabela ligando estes documentos para tornar esta relação rastreável.**
+**Fluxos Alternativos:**|**A1) Quando um Novo Documento é criado e ele é o primeiro documento do Projeto, a ferramenta não irá realizar nenhum procedimento, devido ao fato de que não há outro documento para se relacionar.</br>A2) Quando um Novo Documento é criado e este não tem nenhum vínculo com o(s) documento(s) criado(s) anteriormente.**
+**Fluxos de Exceção:**|**A ferramenta pode não estar totalmente configurada para identificar os documentos com inter-ligação.**
+**Pós-condições:**|**Uma tabela é montada indicando a correlação entre os documentos de acordo com o Projeto montado. Por exemplo, a relação entre o documento de Requisitos e o Documento de Casos de Uso.**
+**Histórico: **|**Pedro Victor , Novembro de 2016.**
+**Notas de Implementação:**|
