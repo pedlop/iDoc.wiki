@@ -16,6 +16,18 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|**Lucas Vinicios, Dezembro de 2016.**
 **Notas de Implementação:**|
 |
+**Código Único:**|**CSU - 05**
+**Sumário**|**O sistema permite auditar cada alteração realizada em um documento**
+**Ator Primário:**|**Usuário.**
+**Ator Secundário:**|**Sistema**
+**Pré-Condições:**|**Estar implementadas as histórias de usuário HU-04 e o CSU-04**
+**Fluxo Principal:**|**O usuário (com devida permissão) acessa e audita as alterações pedentes de aprovação. Caso esteja de acordo,clica no botão aprovar e ela será incorporada ao documento. Caso contrário, o usuário clica no botão Rejeitar. **
+**Fluxos Alternativos:**|****
+**Fluxos de Exceção:**|****
+**Pós-condições:**|****
+**Histórico: **|**Lucas Vinicios, Dezembro de 2016.**
+**Notas de Implementação:**|
+|
 **Código Único:**|**CSU - 07**
 **Sumário**|**O Sistema analisará o vinculo entre documentos criados para determinado Projetoe, criará uma tabela de rastreabilidade.**
 **Ator Primário:**|**Novo Documento criado.**
