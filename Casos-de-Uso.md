@@ -28,8 +28,20 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|**Lucas Vinicios, Dezembro de 2016.**
 **Notas de Implementação:**|
 |
+**Código Único:**|**CSU - 06**
+**Sumário**|**O sistema permite realizar o upload de arquivos que estão relacionados à documentação do projeto.**
+**Ator Primário:**|**Usuário.**
+**Ator Secundário:**|**Sistema**
+**Pré-Condições:**|**Estar implementadas as histórias de usuário HU-01.**
+**Fluxo Principal:**|**O usuário adiciona arquivos à uma pasta dentro do projeto no sistema.  **
+**Fluxos Alternativos:**|****
+**Fluxos de Exceção:**|****
+**Pós-condições:**|****
+**Histórico: **|**Lucas Vinicios, Dezembro de 2016.**
+**Notas de Implementação:**|
+|
 **Código Único:**|**CSU - 07**
-**Sumário**|**O Sistema analisará o vinculo entre documentos criados para determinado Projetoe, criará uma tabela de rastreabilidade.**
+**Sumário**|**O Sistema analisará o vinculo entre documentos criados para determinado Projeto e, criará uma tabela de rastreabilidade.**
 **Ator Primário:**|**Novo Documento criado.**
 **Ator Secundário:**|**Documentos já existentes naquele Projeto.**
 **Pré-Condições:**|**Documentos já foram previamente criados no mesmo Projeto, estes documentos se correlacionam. Certas determinações e especificações dependem ou são utilizadas no Novo Documento criado.**
