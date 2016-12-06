@@ -4,6 +4,18 @@
 #####O Número do Caso de Uso Informado abaixo se dá pelo número da História de Usuário. Por exemplo, a HU01 se relaciona com o CSU01.
 _Nome Caso Uso_| _Descrição única do caso de uso_
 --------------|-------------------------------
+**Código Único:**|**CSU - 04**
+**Sumário**|**O sistema controla o versionamento dos documentos inseridos no projeto**
+**Ator Primário:**|**Usuário.**
+**Ator Secundário:**|**Sistema**
+**Pré-Condições:**|**Estar implementadas as histórias de usuário HU-01 e HU-02**
+**Fluxo Principal:**|**O usuário acessa um documento específico e tem acesso a todas as versões do mesmo.**
+**Fluxos Alternativos:**|****
+**Fluxos de Exceção:**|****
+**Pós-condições:**|****
+**Histórico: **|**Lucas Vinicios, Dezembro de 2016.**
+**Notas de Implementação:**|
+|
 **Código Único:**|**CSU - 07**
 **Sumário**|**O Sistema analisará o vinculo entre documentos criados para determinado Projetoe, criará uma tabela de rastreabilidade.**
 **Ator Primário:**|**Novo Documento criado.**
