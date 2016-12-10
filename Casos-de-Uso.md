@@ -21,9 +21,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Ator Primário:**|**Usuário.**
 **Ator Secundário:**|**Sistema**
 **Pré-Condições:**|**Estar implementadas as histórias de usuário HU-04 e o CSU-04**
-**Fluxo Principal:**|**1.1 O usuário (com devida permissão) acessa e audita as alterações pedentes de aprovação. 
-                       1.2 Caso esteja de acordo,clica no botão aprovar e ela será incorporada ao documento. 
-                       1.3 Caso contrário, o usuário clica no botão Rejeitar. **
+**Fluxo Principal:**|**1.1 O usuário (com devida permissão) acessa e audita as alterações pedentes de aprovação. 1.2 Caso esteja de acordo,clica no botão aprovar e ela será incorporada ao documento. 1.3 Caso contrário, o usuário clica no botão Rejeitar. **
 **Fluxos Alternativos:**|****
 **Fluxos de Exceção:**|****
 **Pós-condições:**|****
