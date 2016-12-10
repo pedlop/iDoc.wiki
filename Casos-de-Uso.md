@@ -33,7 +33,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Ator Primário:**|**Usuário.**
 **Ator Secundário:**|**Sistema**
 **Pré-Condições:**|**Estar implementadas as histórias de usuário HU-01.**
-**Fluxo Principal:**|**O usuário adiciona arquivos à uma pasta dentro do projeto no sistema.  **
+**Fluxo Principal:**|**O usuário adiciona arquivos à uma pasta dentro do projeto no sistema.**
 **Fluxos Alternativos:**|****
 **Fluxos de Exceção:**|****
 **Pós-condições:**|****
