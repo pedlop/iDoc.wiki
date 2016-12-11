@@ -9,9 +9,9 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Ator Primário:**|**Usuário com permissão de gerência para realizar cadastro de projetos.**
 **Ator Secundário:**|
 **Pré-Condições:**|**O usuário deverá estar devidamente logado no sistema, para que o mesmo seja identificado como alguém que tem permissão para tal.**
-**Fluxo Principal:**|**1.1.1 - Na página principal do sistema, o usuário irá clicar na opção de cadastro de projeto.**</br>**1.1.2 - O sistema irá solicitar o preenchimento e escolha dos dados do projeto.</br> 1.1.3 - Após determinado as especificações do projeto desejado, usuário irá salvar dados do projeto.</br> 1.1.4 - Sistema apresentará o projeto solicitado pelo usuário para que ele inicie suas atividades principais.
+**Fluxo Principal:**|**1.1.1 - Na página principal do sistema, o usuário irá clicar na opção de cadastro de projeto.**</br>**1.1.2 - O sistema irá solicitar o preenchimento e escolha dos dados do projeto.**</br>**1.1.3 - Após determinado as especificações do projeto desejado, usuário irá salvar dados do projeto.**</br>**1.1.4 - Sistema apresentará o projeto solicitado pelo usuário para que ele inicie suas atividades principais.**
 **Fluxos Alternativos:**|
-**Fluxos de Exceção:**|**1.1.1 - Quando usuário tenta salvar o projeto, sistema informa que há dados necessários para o cadastro que não foram preenchidos**</br>** 1.1.2 - Usuário preenche os dados necessários e salva os dados**</br>**1.1.3 - O sistema volta para o passo 1.1.4 do fluxo principal. **
+**Fluxos de Exceção:**|**1.1.1 - Quando usuário tenta salvar o projeto, sistema informa que há dados necessários para o cadastro que não foram preenchidos**</br>**1.1.2 - Usuário preenche os dados necessários e salva os dados**</br>**1.1.3 - O sistema volta para o passo 1.1.4 do fluxo principal.**
 **Pós-condições:**|
 **Histórico: **|
 **Notas de Implementação:**|
@@ -21,19 +21,19 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Ator Primário:**|**Usuário com permissão de gerência para realizar atribuição de tarefas para os funcionários da empresa.**
 **Ator Secundário:**|
 **Pré-Condições:**|**O usuário deverá ter um projeto cadastrado.**
-**Fluxo Principal:**| 1.2.1 - Na tela de escolha dos projetos já cadastrados, o usuário irá selecionar o projeto desejado.**</br>**1.2.2 - O sistema irá apresentar as informações do sistema escolhido pelo usuário, assim como as opção de atribuição de tarefas.**</br>** 1.2.3 - Após selecionar a opção desejada, usuário irá escolher o funcionário em questão, assim como vincular uma atividade para o mesmo.**</br>** 1.2.4 - Sistema enviará um notificação para o usuário do funcionário requerido para a atividade a cerca de tais assuntos.
+**Fluxo Principal:**|**1.2.1 - Na tela de escolha dos projetos já cadastrados, o usuário irá selecionar o projeto desejado.**</br>**1.2.2 - O sistema irá apresentar as informações do sistema escolhido pelo usuário, assim como as opção de atribuição de tarefas.**</br>**1.2.3 - Após selecionar a opção desejada, usuário irá escolher o funcionário em questão, assim como vincular uma atividade para o mesmo.**</br>**1.2.4 - Sistema enviará um notificação para o usuário do funcionário requerido para a atividade a cerca de tais assuntos.**
 **Fluxos Alternativos:**|
-**Fluxos de Exceção:**|**1.2.1 - Usuário não encontra funcionário na lista de funcionários da empresa **</br> 1.2.2 - Sistema apresenta a opção de cadastro de usuário.**</br>**1.2.3 - Usuário realiza o cadastro do funcionário para o sistema e volta ao passo 1.2.1 do fluxo principal. 
+**Fluxos de Exceção:**|**1.2.1 - Usuário não encontra funcionário na lista de funcionários da empresa.**</br>**1.2.2 - Sistema apresenta a opção de cadastro de usuário.**</br>**1.2.3 - Usuário realiza o cadastro do funcionário para o sistema e volta ao passo 1.2.1 do fluxo principal.** 
 **Pós-condições:**|
 **Histórico: **|
 **Notas de Implementação:**|
 |
 **Código Único:**|**CSU - 1.3**
-**Sumário**|**O caso de uso 1.3 tem a finalidade de mostrar o passo a passo para a visualização do calendário do projeto, ou seja, todas as atividades e suas respecitivas datas, assim como funcionário atribuídos para as mesmas.**
+**Sumário**|**O caso de uso 1.3 tem a finalidade de mostrar o passo a passo para a visualização do calendário do projeto, ou seja, todas as atividades e suas respectivas datas, assim como funcionário atribuídos para as mesmas.**
 **Ator Primário:**|**Qualquer usuário com cadastro no sistema para aquela empresa que mantém os projetos.**
 **Ator Secundário:**|
-**Pré-Condições:**| Usuário deve estar logado na empresa desejada.
-**Fluxo Principal:**| 1.3.1 - Na tela principal do sistema, usuário clicará na opção de visualização do calendário, e logo após no projeto desejado.**</br>**1.3.2 - O sistema irá apresentar as informações do calendário do projeto.
+**Pré-Condições:**|**Usuário deve estar logado na empresa desejada.**
+**Fluxo Principal:**|**1.3.1 - Na tela principal do sistema, usuário clicará na opção de visualização do calendário, e logo após no projeto desejado.**</br>**1.3.2 - O sistema irá apresentar as informações do calendário do projeto.**
 **Fluxos Alternativos:**|
 **Fluxos de Exceção:**|
 **Pós-condições:**|
@@ -42,27 +42,27 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 |
 **Código Único:**|**CSU - 2.1**
 **Sumário**|**O caso de uso 2.1 tem a finalidade de mostrar o passo a passo para armazenar os requisitos de um projeto.**
-**Ator Primário:**|**Usuário com permissão de gerência para realizar cadastro de requisitos para um projeto. **
-**Ator Secundário:**|** **
+**Ator Primário:**|**Usuário com permissão de gerência para realizar cadastro de requisitos para um projeto.**
+**Ator Secundário:**|****
 **Pré-Condições:**|**O usuário deverá estar devidamente logado no sistema, assim como existir um projeto já cadastrado.**
-**Fluxo Principal:**|** 2.1.1 - O usuário irá selecionar o projeto desejado e também a opção de adicionar requisitos para o mesmo.**</br>**2.1.2 - O sistema irá solicitar o preenchimento dos requisitos.**</br>** 2.1.3 - Após preenchido, o usuário salva os requisitos para o projeto.**
-**Fluxos Alternativos:**|** Usuário deseja alterar requisitos para o projeto: **</br>**2.1.1 - Usuário irá selecionar a opção de alterar os requisitos. **</br>**2.1.2 - Sistema irá solicitar o preenchimento das novas alterações. **</br>**2.1.3 - Usuário irá preencher com as novas informações e clicar na opção de salvar.**
-**Fluxos de Exceção:**|** **
-**Pós-condições:**|** **
-**Histórico: **|** **
-**Notas de Implementação:**|** **
+**Fluxo Principal:**|**2.1.1 - O usuário irá selecionar o projeto desejado e também a opção de adicionar requisitos para o mesmo.**</br>**2.1.2 - O sistema irá solicitar o preenchimento dos requisitos.**</br>**2.1.3 - Após preenchido, o usuário salva os requisitos para o projeto.**
+**Fluxos Alternativos:**|**Usuário deseja alterar requisitos para o projeto:**</br>**2.1.1 - Usuário irá selecionar a opção de alterar os requisitos.**</br>**2.1.2 - Sistema irá solicitar o preenchimento das novas alterações.**</br>**2.1.3 - Usuário irá preencher com as novas informações e clicar na opção de salvar.**
+**Fluxos de Exceção:**|****
+**Pós-condições:**|****
+**Histórico: **|****
+**Notas de Implementação:**|****
 |
 **Código Único:**|**CSU - 3.1**
 **Sumário**|**O caso de uso 3.1 tem a finalidade de mostrar o passo a passo para o preenchimento dos modelos de documentação escolhidos para um projeto.**
-**Ator Primário:**|**Usuário cadastrado para o projeto. **
-**Ator Secundário:**|** **
+**Ator Primário:**|**Usuário cadastrado para o projeto.**
+**Ator Secundário:**|****
 **Pré-Condições:**|**O usuário deverá estar devidamente logado no sistema, assim como estar na página principal do projeto selecionado.**
-**Fluxo Principal:**|** 3.1.1 - O usuário irá selecionar o projeto desejado, e logo após selecionar a opção de modelos de documentação para o projeto.**</br>**3.1.2 - O sistema irá apresentar uma listagem da documentação proposta para aquele tipo de projeto, assim como uma breve síntese do objetivo de cada documento.**</br>** 3.1.3 - Usuário irá clicar no documento de interesse e preenchê-lo de acordo com as necessidades, salvando ao final do processo.**
-**Fluxos Alternativos:**|** Alteração de documento já preenchido** </br>** 3.1.1 - Usuário selecionará a opção de Documentação do Projeto (lembrando que esta é diferente da opção de modelos/templates para o projeto), onde estará presente toda a documentação já manuseada para o mesmo, e selecionará a opção de alterar projeto. **</br> ** 3.1.2 - Sistema apresentará documento de forma com que este possa ser alterado com as novas informações.**</br>** 3.1.3 - Usuário incluirá novas informações e salvará essas alterações. **
-**Fluxos de Exceção:**|** **
-**Pós-condições:**|** **
-**Histórico: **|** **
-**Notas de Implementação:**|** **
+**Fluxo Principal:**|**3.1.1 - O usuário irá selecionar o projeto desejado, e logo após selecionar a opção de modelos de documentação para o projeto.**</br>**3.1.2 - O sistema irá apresentar uma listagem da documentação proposta para aquele tipo de projeto, assim como uma breve síntese do objetivo de cada documento.**</br>**3.1.3 - Usuário irá clicar no documento de interesse e preenchê-lo de acordo com as necessidades, salvando ao final do processo.**
+**Fluxos Alternativos:**|**Alteração de documento já preenchido**</br>**3.1.1 - Usuário selecionará a opção de Documentação do Projeto (lembrando que esta é diferente da opção de modelos/templates para o projeto), onde estará presente toda a documentação já manuseada para o mesmo, e selecionará a opção de alterar projeto.**</br>**3.1.2 - Sistema apresentará documento de forma com que este possa ser alterado com as novas informações.**</br>**3.1.3 - Usuário incluirá novas informações e salvará essas alterações.**
+**Fluxos de Exceção:**|****
+**Pós-condições:**|****
+**Histórico: **|****
+**Notas de Implementação:**|****
 |
 **Código Único:**|**CSU - 04**
 **Sumário**|**O sistema controla o versionamento dos documentos inseridos no projeto**
