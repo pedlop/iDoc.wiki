@@ -6,10 +6,10 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 --------------|-------------------------------
 **Código Único:**|**CSU - 1.1**
 **Sumário**|**O caso de uso 1.1 tem a finalidade de mostrar o passo a passo para um cadastro de projeto.**
-**Ator Primário:**|*Usuário com permissão de gerência para realizar cadastro de projetos. *
+**Ator Primário:**|Usuário com permissão de gerência para realizar cadastro de projetos. 
 **Ator Secundário:**|
 **Pré-Condições:**|**O usuário deverá estar devidamente logado no sistema, para que o mesmo seja identificado como alguém que tem permissão para tal.**
-**Fluxo Principal:**| 1.1.1 - Na página principal do sistema, o usuário irá clicar na opção de cadastro de projeto.**</br>**1.1.2 - O sistema irá solicitar o preenchimento e escolha dos dados do projeto.**</br>** 1.1.3 - Após determinado as especificações do projeto desejado, usuário irá salvar dados do projeto.**</br>** 1.1.4 - Sistema apresentará o projeto solicitado pelo usuário para que ele inicie suas atividades principais.
+**Fluxo Principal:**| 1.1.1 - Na página principal do sistema, o usuário irá clicar na opção de cadastro de projeto.**</br>**1.1.2 - O sistema irá solicitar o preenchimento e escolha dos dados do projeto.</br> 1.1.3 - Após determinado as especificações do projeto desejado, usuário irá salvar dados do projeto.</br> 1.1.4 - Sistema apresentará o projeto solicitado pelo usuário para que ele inicie suas atividades principais.
 **Fluxos Alternativos:**|
 **Fluxos de Exceção:**|**1.1.1 - Quando usuário tenta salvar o projeto, sistema informa que há dados necessários para o cadastro que não foram preenchidos**</br>** 1.1.2 - Usuário preenche os dados necessários e salva os dados**</br>**1.1.3 - O sistema volta para o passo 1.1.4 do fluxo principal. **
 **Pós-condições:**|
