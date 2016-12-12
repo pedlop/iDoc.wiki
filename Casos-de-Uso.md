@@ -4,7 +4,7 @@
 #####O Número do Caso de Uso Informado abaixo se dá pelo número da História de Usuário. Por exemplo, a HU01 se relaciona com o CSU01.
 _Nome Caso Uso_| _Descrição única do caso de uso_
 --------------|-------------------------------
-**Código Único:**|**CSU - 1.1**
+**Código Único:**|**CSU - 01.1**
 **Sumário**|**O caso de uso 1.1 tem a finalidade de mostrar o passo a passo para um cadastro de projeto.**
 **Ator Primário:**|**Usuário com permissão de gerência para realizar cadastro de projetos.**
 **Ator Secundário:**|
@@ -16,7 +16,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|
 **Notas de Implementação:**|
 |
-**Código Único:**|**CSU - 1.2**
+**Código Único:**|**CSU - 01.2**
 **Sumário**|**O caso de uso 1.2 tem a finalidade de mostrar o passo a passo para a atribuição de uma tarefa um determinado funcionário.**
 **Ator Primário:**|**Usuário com permissão de gerência para realizar atribuição de tarefas para os funcionários da empresa.**
 **Ator Secundário:**|
@@ -28,7 +28,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|
 **Notas de Implementação:**|
 |
-**Código Único:**|**CSU - 1.3**
+**Código Único:**|**CSU - 01.3**
 **Sumário**|**O caso de uso 1.3 tem a finalidade de mostrar o passo a passo para a visualização do calendário do projeto, ou seja, todas as atividades e suas respectivas datas, assim como funcionário atribuídos para as mesmas.**
 **Ator Primário:**|**Qualquer usuário com cadastro no sistema para aquela empresa que mantém os projetos.**
 **Ator Secundário:**|
@@ -40,7 +40,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|
 **Notas de Implementação:**|
 |
-**Código Único:**|**CSU - 2.1**
+**Código Único:**|**CSU - 02**
 **Sumário**|**O caso de uso 2.1 tem a finalidade de mostrar o passo a passo para armazenar os requisitos de um projeto.**
 **Ator Primário:**|**Usuário com permissão de gerência para realizar cadastro de requisitos para um projeto.**
 **Ator Secundário:**|****
@@ -52,7 +52,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|****
 **Notas de Implementação:**|****
 |
-**Código Único:**|**CSU - 3.1**
+**Código Único:**|**CSU - 03**
 **Sumário**|**O caso de uso 3.1 tem a finalidade de mostrar o passo a passo para o preenchimento dos modelos de documentação escolhidos para um projeto.**
 **Ator Primário:**|**Usuário cadastrado para o projeto.**
 **Ator Secundário:**|****
@@ -76,7 +76,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|**Lucas Vinicios, Dezembro de 2016.**
 **Notas de Implementação:**|
 |
-**Código Único:**|**CSU - 05**
+**Código Único:**|**CSU - 05.1**
 **Sumário**|**O sistema permite auditar cada alteração realizada em um documento**
 **Ator Primário:**|**Usuário.**
 **Ator Secundário:**|**Sistema**
@@ -88,7 +88,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|**Lucas Vinicios, Dezembro de 2016.**
 **Notas de Implementação:**|
 |
-**Código Único:**|**CSU - 06**
+**Código Único:**|**CSU - 05.2**
 **Sumário**|**O sistema permite realizar o upload de arquivos que estão relacionados à documentação do projeto.**
 **Ator Primário:**|**Usuário.**
 **Ator Secundário:**|**Sistema**
@@ -100,7 +100,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|**Lucas Vinicios, Dezembro de 2016.**
 **Notas de Implementação:**|
 |
-**Código Único:**|**CSU - 07**
+**Código Único:**|**CSU - 06**
 **Sumário**|**O sistema exibe os documentos necessários para atingir o nível de projeto que o usuário implementou**
 **Ator Primário:**|**Usuário.**
 **Ator Secundário:**|**Sistema**
@@ -112,7 +112,7 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|**Lucas Vinicios, Dezembro de 2016.**
 **Notas de Implementação:**|
 |
-**Código Único:**|**CSU - 08**
+**Código Único:**|**CSU - 07**
 **Sumário**|**O Sistema analisará o vinculo entre documentos criados para determinado Projeto e, criará uma tabela de rastreabilidade.**
 **Ator Primário:**|**Novo Documento criado.**
 **Ator Secundário:**|**Documentos já existentes naquele Projeto.**
@@ -124,14 +124,26 @@ _Nome Caso Uso_| _Descrição única do caso de uso_
 **Histórico: **|**Pedro Victor , Novembro de 2016.**
 **Notas de Implementação:**|
 |
-**Código Único:**|**CSU - 09**
+**Código Único:**|**CSU - 08**
 **Sumário**|**A Ferramenta se apoia em um sistema em que são atríbuidas tarefas para os funcionários nos Documentos criados ou a criar.**
 **Ator Primário:**|**Tarefas atríbuidas no sistema pelo Chefe.**
 **Ator Secundário:**|**Responsáveis por realizar cada tarefa.**
-**Pré-Condições:**|**A completar.**
-**Fluxo Principal:**|**A completar.**
-**Fluxos Alternativos:**|**A completar.**
-**Fluxos de Exceção:**|**A completar.**
-**Pós-condições:**|**A completar.**
+**Pré-Condições:**|**A ferramenta é capaz de se integrar a uma ferramenta com a metódo Kanban, por exemplo, o Trello ou, a própria ferramenta sirva como tal método.**
+**Fluxo Principal:**|**O chefe da equipe cria e distribui as tarefas na ferramenta com Kanban.**
+**Fluxos Alternativos:**|****
+**Fluxos de Exceção:**|****
+**Pós-condições:**|****
 **Histórico: **|**Pedro Victor , Novembro de 2016.**
+**Notas de Implementação:**|
+|
+**Código Único:**|**CSU - 09**
+**Sumário**|**As tarefas atribuidas no Kanban serão colocadas sobre controle de rastreabilidade conforme funcionalidades finalizadas.**
+**Ator Primário:**|**Usuário.**
+**Ator Secundário:**|**Tarefas a fazer (no Kanban) e Funcionalidades prontas.**
+**Pré-Condições:**|**A ferramenta já possui um sistema Kanban e o usuário tem a possibilidade de ativar a rastreabilidade da tarefas do Kanban no Projeto.**
+**Fluxo Principal:**|**O usuário escolhe ativar a rastreabilidade das tarefas e cada tarefa se liga à sua respectiva funcionalidade ou execução feita.**
+**Fluxos Alternativos:**|****
+**Fluxos de Exceção:**|****
+**Pós-condições:**|****
+**Histórico: **|**Pedro Victor , Dezembro de 2016.**
 **Notas de Implementação:**|
