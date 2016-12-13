@@ -3,7 +3,7 @@ Apresentação do iDoc
 
 ### Proposta 
 
-A proposta do iDoc é facilitar a elaboração e manutenção da documentação de um projeto de software, de modo a atender o modelo de processo apresentado pelo [MPS.Br](www.softex.br/mpsbr/ 'MPS.Br'). Inicialmente o nosso produto irá ajudar na elaboração, adequação e controle da documentação baseado no [MPS.Br Nível G](http://www.softex.br/wp-content/uploads/2016/04/MPS.BR_Guia_de_Implementacao_Parte_1_2016-com-ISBN.pdf Nível G)e posteriormente nos demais níveis.
+A proposta do iDoc é facilitar a elaboração e manutenção da documentação de um projeto de software, de modo a atender o modelo de processo apresentado pelo [MPS.Br](www.softex.br/mpsbr/ 'MPS.Br'). Inicialmente o nosso produto irá ajudar na elaboração, adequação e controle da documentação baseado no [MPS.Br Nível G](http://www.softex.br/wp-content/uploads/2016/04/MPS.BR_Guia_de_Implementacao_Parte_1_2016-com-ISBN.pdf Nível G) e posteriormente nos demais níveis.
 
 ### Problema
 
