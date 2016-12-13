@@ -1,8 +1,14 @@
-#Processo de Gerência de Projetos
+Processo de Gerência de Projetos
+------
+versão 1.5
 
-###Para gerência de projetos temos como base o sistema SCRUM ,  a metodologia SCRUM não exclusividade da área de desenvolvimento de software, sendo uma metodologia comum para pequenas equipes que usam de práticas ágeis.
+### Sobre o Processo
 
-###Alguns conceitos temos que ter em mente para aplicar a técnica.  Segue listado abaixo os termos do Scrum.:
+Para gerência de projetos temos como base o sistema SCRUM ,  a metodologia SCRUM não exclusividade da área de desenvolvimento de software, sendo uma metodologia comum para pequenas equipes que usam de práticas ágeis.
+
+###Conceitos
+
+Alguns conceitos temos que ter em mente para aplicar a técnica.  Segue listado abaixo os termos do Scrum.:
 - **Sprint:**
 	- **Faixa bem definida de tempo, onde a equipe compromete-se a cumprir as tarefas elicitadas no Sprint Plannig, as faixas de tempo serão acordadas durante Sprint Planning.**
 - **Product Owner:**
@@ -29,4 +35,4 @@
 -----------------------------------------------------
 ![](https://lh5.googleusercontent.com/0-tgf-M6nTpCZiAWh_A0FRlvU5VBnkb-rBk-EI3F9QK3keIB-pYC8A3wCSL7cAaZiL4qtVAWia2wotI=w1375-h737-rw)
 -----------------------------------------------------
-#### E de sua importância que cadas vez mais a equipe colabore com a melhoria contínua dos processos, procure ler mais informações sobre Scrum e suas práticas afim de melhorar a adoção do Srum em nossa organização, neste documento temos um resumo mínimo e básico sobre o Scrum para uma adoção com sucesso todos devem procurar ler mais sobre Scrum.
+* **OBS.:** É de suma importância que cada vez mais a equipe colabore com a melhoria contínua dos processos, procure ler mais informações sobre Scrum e suas práticas afim de melhorar a adoção do Srum em nossa organização, neste documento temos um resumo mínimo e básico sobre o Scrum para uma adoção com sucesso todos devem procurar ler mais sobre Scrum.

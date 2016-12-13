@@ -1,7 +1,11 @@
-# Casos de Uso
+Casos de Uso
+------
+versão 2.0
 
-#####Documento com todos os casos de uso do projeto, onde cada é proveniente de uma história de usuário.
-#####O Número do Caso de Uso Informado abaixo se dá pelo número da História de Usuário. Por exemplo, a HU01 se relaciona com o CSU01.
+######Documento com todos os casos de uso do projeto, onde cada é proveniente de uma história de usuário.
+
+######O Número do Caso de Uso Informado abaixo se dá pelo número da História de Usuário. Por exemplo, a HU01 se relaciona com o CSU01.
+
 _Nome Caso Uso_| _Descrição única do caso de uso_
 --------------|-------------------------------
 **Código Único:**|**CSU - 01.1**

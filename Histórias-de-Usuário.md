@@ -1,6 +1,8 @@
-# Histórias de Usuário
+Histórias de Usuário
+------
+versão 1.0
 
-Codigo Historia | Título | Descrição
+Código Historia | Título | Descrição
 ----------------|--------|----------
 HU-01| Cadastrar Projeto | Eu como gerente de projetos de pequenas e médias empresas de software, gostaria de ter uma ferramenta onde fosse possível, cadastrar projetos e pode atribuir tarefas aos funcionários bem como acompanha o calendário do mesmo, de maneira simples.
 HU-02| Analista de Requisitos | Eu gestor de pequenas e médias empresas de software gostaria de ter uma ferramenta que apoiasse a documentação dos meus projetos, onde pudesse de maneira organizada guardar os requisitos dos projetos da organização. 

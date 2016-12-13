@@ -1,4 +1,7 @@
-## iDoc tem como objetivo auxiliar as empresas de desenvolvimento a melhorarem a documentação de seus produtos, contribuindo assim para um software melhor documentado, essas praticas associadas ao ciclo de vida de qualquer sistema contribuem para um software melhor,sendo assim para que frutos desse projeto possam ser usufruídos por todos o software sera feito sobre a licença [GPLv3](https://www.gnu.org/licenses/gpl.html).
+#Licença
+-------
+
+######iDoc tem como objetivo auxiliar as empresas de desenvolvimento a melhorarem a documentação de seus produtos, contribuindo assim para um software melhor documentado, essas praticas associadas ao ciclo de vida de qualquer sistema contribuem para um software melhor,sendo assim para que frutos desse projeto possam ser usufruídos por todos o software sera feito sobre a licença [GPLv3](https://www.gnu.org/licenses/gpl.html).
 
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007

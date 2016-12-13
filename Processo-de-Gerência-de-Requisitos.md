@@ -1,10 +1,16 @@
-#Processo de Levantamento dos Requisitos
+Processo de Levantamento dos Requisitos
+-----
+versão 1.1
 
-###Todo projeto de software passa pela fase de elicitação de requisitos, sendo de suma importância que todos os membros da equipe o intendimento do projeto, as expectativas envolvidas, o que se espera do software a ser construído.
-###Com a adoção do Scrum como técnica para gerenciamento de projetos, achamos que a adoção da técnica de história de usuário seria a que melhor encaixaria em nosso processo de desenvolvimento. Temos então como entrada para esse processo as tarefas que já foram elicitadas para um Sprint.
-###Com base em cada tarefa devemos montar a história de usuário com a funcionalidade, descrita. E com estas histórias devemos montar os **Casos de Uso**, que servirão de insumo para nosso processo de Arquitetura e Design, casos de uso podem anteder uma o mais histórias de usuário sendo estes refinados se preciso no processo de arquitetura.
+###Sobre o Processo
+Todo projeto de software passa pela fase de elicitação de requisitos, sendo de suma importância que todos os membros da equipe o intendimento do projeto, as expectativas envolvidas, o que se espera do software a ser construído.
 
-###Abaixo segue templates de dos documentos produzidos nesta etapa. Sendo eles a **FICHA DE HISTÓRIA DE USUÁRIO** & **CASO DE USO**.
+Com a adoção do Scrum como técnica para gerenciamento de projetos, achamos que a adoção da técnica de história de usuário seria a que melhor encaixaria em nosso processo de desenvolvimento. Temos então como entrada para esse processo as tarefas que já foram elicitadas para um Sprint.
+
+Com base em cada tarefa devemos montar a história de usuário com a funcionalidade, descrita. E com estas histórias devemos montar os **Casos de Uso**, que servirão de insumo para nosso processo de Arquitetura e Design, casos de uso podem anteder uma o mais histórias de usuário sendo estes refinados se preciso no processo de arquitetura.
+
+###Template
+* Abaixo segue templates de dos documentos produzidos nesta etapa. Sendo eles a **FICHA DE HISTÓRIA DE USUÁRIO** & **CASO DE USO**.
 
 
 **História de Usuário**
@@ -34,7 +40,9 @@ Nome Caso Uso:| Descrição única do caso de uso.
 **Histórico: **|**Esse item da descrição do caso de uso pode declarar informações como o autor do caso de uso, a data em que ele foi criado, além de eventuais modificações no seu conteúdo.**
 **Notas de Implementação:**|**Na descrição dos fluxos (principal, alternativos e de exceção) de um caso de uso, o objetivo é manter a narrativa em alto nível e utilizar a terminologia do domínio do negócio. Entretanto, ao realizar tais descrições, pode vir à mente do autor do caso de uso algumas considerações relativas à implementação desse caso de uso. A secção notas de implementação serve para capturar essas ideias. Note que essa seção não é a especificação da solução para implementar um caso de uso. Ela serve tão somente para capturar idéias de implementação relevantes que passaram pela cabeça do autor do caso de uso enquanto o está descrevendo.**
 
-###E papel da engenharia de requisitos, manter de maneira sistemática atualizada, as tabelas de rastreabilidade entre as histórias de usuário, e os casos de uso. Segue abaixo o  templete a ser usado como guia.
+###Papel
+
+É papel da engenharia de requisitos, manter de maneira sistemática atualizada, as tabelas de rastreabilidade entre as histórias de usuário, e os casos de uso. Segue abaixo o  templete a ser usado como guia.
 
 Código História Usuário|CS01|CS02|CS03|CS04|CS05|CS06|CS07|CS08|CS09|CS-10
 -----------------------|----|----|----|----|----|----|----|----|----|----

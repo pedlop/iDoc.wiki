@@ -1,3 +1,7 @@
+Documento Visão
+-------
+versão 1.2
+
 #Introdução
  **1. Finalidade**
 
@@ -20,8 +24,8 @@ Este software e uma iniciativa coletiva a ser usada como instrumento de avaliaç
 
 Desenvolver um software que apoie pequenas e médias empresas a documentar seus sistemas, de maneira que seja flexível ao ponto de empresas com ou sem uma estrutura de processos possam usufruir do software.
 
-#Descrição dos Atores 
-`
+#Descrição dos Atores
+
 <table>
   <tr>
 	<td>Ator</td>
