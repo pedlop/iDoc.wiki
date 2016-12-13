@@ -1,6 +1,6 @@
 Processo de Levantamento dos Requisitos
 -----
-versão 1.1
+versão 1.2
 
 ###Sobre o Processo
 Todo projeto de software passa pela fase de elicitação de requisitos, sendo de suma importância que todos os membros da equipe o intendimento do projeto, as expectativas envolvidas, o que se espera do software a ser construído.
@@ -60,5 +60,5 @@ HU-11|----|----|----|----|----|----|----|----|----|X
 
 
 -----------------------------------------
-![enter image description here](https://lh3.googleusercontent.com/SJ6gjKB8-ZW_PcvYtOAYK4IxdSRfeDyZlx1XD8A-KYuV3uxAka7KtjLGLb5xceMkC_afoJLgdffROBc=w1375-h737-rw)
+![Requisitos](https://github.com/pedlop/iDoc/blob/master/Fluxo%20dos%20Processos/BMPN_Analise.png?raw=true)
 

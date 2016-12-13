@@ -1,6 +1,6 @@
 Processo de Codificação & Testes
 -----
-versão 1.2
+versão 1.3
 
 ###Sobre o Processo
 
@@ -15,4 +15,4 @@ O primeiro passo e a cada rotina nova, funcionalidade a ser implementada, faz-se
 * ######Refatoramos o código da nova funcionalidade;
 * ######Escrevemos o próximo teste.
 
-![enter image description here](https://lh5.googleusercontent.com/mTb5HVM51XrhVZPEif4xcb-VDYgos39abmHFSd2OfJ01hIOs4iF3YId0LvSbQpS_-GION7zdxVsqkjY=w1375-h737-rw)
+![Teste](https://github.com/pedlop/iDoc/blob/master/Fluxo%20dos%20Processos/BPMN_Codificacao-Teste.png?raw=true)

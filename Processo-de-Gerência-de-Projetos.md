@@ -1,6 +1,6 @@
 Processo de Gerência de Projetos
 ------
-versão 1.5
+versão 1.6
 
 ### Sobre o Processo
 
@@ -33,6 +33,6 @@ Alguns conceitos temos que ter em mente para aplicar a técnica.  Segue listado 
 - **Sprint Review Meeting:**
 	- **Ao fim de cada Sprint a equipe reuni-se com o todos os membros e com os demais membros, para demonstrar a todos Stackholders o que foi produzido, demonstrar se possível o progresso alcançado naquela faixa de tempo(Sprint).**
 -----------------------------------------------------
-![](https://lh5.googleusercontent.com/0-tgf-M6nTpCZiAWh_A0FRlvU5VBnkb-rBk-EI3F9QK3keIB-pYC8A3wCSL7cAaZiL4qtVAWia2wotI=w1375-h737-rw)
+![Projeto](https://github.com/pedlop/iDoc/blob/master/Fluxo%20dos%20Processos/BMPN_GP.png?raw=true)
 -----------------------------------------------------
 * **OBS.:** É de suma importância que cada vez mais a equipe colabore com a melhoria contínua dos processos, procure ler mais informações sobre Scrum e suas práticas afim de melhorar a adoção do Srum em nossa organização, neste documento temos um resumo mínimo e básico sobre o Scrum para uma adoção com sucesso todos devem procurar ler mais sobre Scrum.
