@@ -1,6 +1,6 @@
 Processo de Análise - Orientada a Objetos OO
 -----
-versão 1.1
+versão 1.2
 
 ### Definição
 
@@ -19,4 +19,4 @@ Como primeiro passo, devemos analisar o domínio do problema, e chegar assim a u
 
 Note que não é possível que qualquer projeto de software atenda com 100% de eficiência todos os requisitos não-funcionais acima listados, cabe ao arquiteto de software ter o discernimento de quais pontos são de maior valor para o negócio , e elaborar uma arquitetura que atenda o mesmos.
 
-[Diagrama](https://lh6.googleusercontent.com/nezR0U8leC_rvNF5Xk6EMt8AIlVpaPr7gBSPoKclDVhRI0-gcc3xxwV09w8rP-vIfLX78zCMqE1qdnY=w1375-h786-rw)
+![Analise](https://github.com/pedlop/iDoc/blob/master/Fluxo%20dos%20Processos/BPMN_Analise-Arquitetura.png?raw=true)
